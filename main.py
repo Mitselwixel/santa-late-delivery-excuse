@@ -3,7 +3,7 @@ import os
 
 EXCUSE = (
     "Sorry I'm late — your neighbor's inflatable Santa challenged me "
-    "to a staring contest, and I wasn't about to lose to a man full of air."
+    "to a staring contest, and I refuse to lose to a man full of air."
 )
 
 
